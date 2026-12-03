@@ -6,15 +6,13 @@
 
 ```powershell
 scoop bucket add qmdch1 https://github.com/qmdch1/scoop-bucket
-scoop install qmdch1/sshdesk
+scoop install qmdch1/chronograph
 ```
 
 | 앱 | 설명 | 저장소 |
 | --- | --- | --- |
-| `sshdesk` | SSH 접속, 다중 Bastion 경유, 터널, 내부 웹 바로가기 관리 | [Gatedock](https://github.com/qmdch1/Gatedock) |
 | `media-inspector` | 파일 검색, 중복 파일 찾기, 동영상 품질 검사 (ffprobe 포함) | [media-inspector](https://github.com/qmdch1/media-inspector) |
 | `chronograph` | 활성 창 사용 시간 기록 | [chronograph](https://github.com/qmdch1/chronograph) |
-| `pulse-ops` | 서버·DB·Redis·HTTP 관측 대시보드 (단독 실행 바이너리) | [pulse-ops](https://github.com/qmdch1/pulse-ops) |
 
 업데이트는 `scoop update *`로 받습니다. 새 릴리스는 Excavator 워크플로가 4시간마다 확인해 매니페스트에 반영합니다.
 
